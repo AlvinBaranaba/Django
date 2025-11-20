@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Product</title>
+</head>
+<body>
+<a href="{% url 'my_home' %}">Home</a>
+<a href="{% url 'my_about' %}">About</a>
+<a href="{% url 'my_service' %}">Services</a>
+<a href="{% url 'my_product' %}">Products</a>
+<a href="{% url 'my_contact' %}">Contacts</a>
+<h2>This is product page</h2>
+<p><span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus autem consequatur doloremque eaque eum laboriosam laudantium numquam perspiciatis sit temporibus? Atque dolores est expedita magni non obcaecati reprehenderit suscipit veniam?</span></p>
+
+<img src="{% static 'image/nissan.jpg' %}" alt="">
+</body>
+</html>
